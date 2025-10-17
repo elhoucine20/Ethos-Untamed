@@ -23,6 +23,10 @@
   background-color: #f8f805;
   color: rgb(6, 6, 6);
 }
+#friendss{
+  background-color: #22e810c8;
+  color: rgb(6, 6, 6);
+}
 .chose {
   color: white;
   font-weight: 200;
@@ -105,6 +109,11 @@ aside p:nth-child(2){
 .ligne3 {
   background-color: #06d933c8;
   width: 270px;
+  height: 4px;
+}
+.ligne3-5{
+  background-color: #06d933c8;
+  width: 600px;
   height: 4px;
 }
 .ligne3-3{
@@ -194,6 +203,36 @@ aside p:nth-child(2){
   margin-top: 350px;
   margin-bottom: 100px;
 }
+.trois-img{
+  display: inline-block;
+  justify-content: center;
+  position: absolute;
+  bottom: 90px;
+}
+.slah{
+  width: 200px;
+  height: 200px;
+  position: relative;
+  right: 300px;
+  bottom: 60px;
+}
+
+.fighter{
+  width: 300px;
+  height: 300px;
+  position: absolute;
+  right: 20px;
+  bottom: 40px;
+}
+.imoji{
+  width: 150px;
+  height: 200px;
+  position: absolute;
+  bottom: 90px;
+  left: 350px;
+}
+
+
 .max-img{
     width: 30px;
   height: 50px;
@@ -295,15 +334,15 @@ gap: 30px;
 
 }
 .sharee{
-    border: white solid;
+    border: rgb(255, 255, 255) solid;
+    color: #000;
     display: flex;
     justify-content: space-between;
     gap: 10px;
     position: absolute;
     top: 440px;
-    padding: 0px 10px;
     right: 290px;
-    border-radius:10px 0px 0px 0px ;
+    /* border-radius:10px 0px 0px 0px ; */
 }
 .A0B4{
   border: white solid;
@@ -337,9 +376,33 @@ gap: 30px;
   top: 5px;
 }
 
-
-
-
+#youre{
+position: relative;
+top: 40px;
+left: 180px;
+}
+.paragraph{
+  position: absolute;
+  top: 360px;
+  left: 170px;
+}
+.place{
+position: absolute;
+top: 310px;
+right: 100px;
+}
+.next{
+  position: absolute;
+  right: 230px;
+  padding: 10px;
+  top: 46px;
+  
+}
+.fin{
+  position: relative;
+  left: 60px;
+  top: 20px;
+}
 
 
 @font-face {
